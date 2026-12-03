@@ -1,0 +1,6 @@
+ .header { border-bottom: 1px solid var(--line); background: var(--paper); }
+.inner { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; min-height: 76px; flex-wrap: wrap; padding-block: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .55rem; font-weight: 750; font-size: 1.12rem; }
+.mark { color: var(--teal); font-size: 1.6rem; line-height: 1; }
+.nav { display: flex; flex-wrap: wrap; gap: 1.2rem; font-size: .92rem; }
+.nav a:hover { color: var(--teal); }

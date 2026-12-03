@@ -1,0 +1,13 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { services, getService } from "../src/features/services/data.ts";
+import { locations, filterLocations } from "../src/features/locations/data.ts";
+import { validateContact } from "../src/features/contact/validation.ts";
+import { navigation } from "../src/lib/site.ts";
+test("service slugs are unique", () => assert.equal(new Set(services.map(s => s.slug)).size, services.length));
+test("service lookup finds known slug and rejects missing slug", () => { assert.equal(getService("eye-exam")?.name, "Comprehensive eye exam"); assert.equal(getService("missing"), undefined); });
+test("location search normalizes whitespace and case", () => assert.deepEqual(filterLocations("  PASIG ").map(x => x.id), ["central"]));
+test("location search handles empty and missing results", () => { assert.equal(filterLocations("").length, locations.length); assert.deepEqual(filterLocations("unknown"), []); });
+test("valid contact data passes", () => assert.deepEqual(validateContact({ name: "Demo User", email: "demo@example.test", message: "A sample message." }), {}));
+test("invalid contact data returns field errors", () => assert.deepEqual(Object.keys(validateContact({ name: " ", email: "invalid", message: "short" })), ["name", "email", "message"]));
+test("navigation includes all baseline pages", () => assert.deepEqual(navigation.map(x => x.href), ["/", "/services", "/locations", "/about", "/contact"]));

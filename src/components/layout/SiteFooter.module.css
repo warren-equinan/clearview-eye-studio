@@ -1,0 +1,4 @@
+ .footer { background: #173b37; color: #f6faf6; padding: 2.5rem 0; }
+.inner { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; }
+.inner p { color: #c0d8d2; margin: .5rem 0 0; }
+.inner a { color: #dcf5eb; }
