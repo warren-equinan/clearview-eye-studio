@@ -1,6 +1,6 @@
 # Clearview Eye Studio - Project Overview
 
-<!-- blueprint:source-hash d28cfa5fdbfec68834538d45eb5b68bfc6fd3cc76f4942dac7622bb9c03122f1 -->
+<!-- blueprint:source-hash 19bee21aa506c7820d17cacb7276e7a181e659ca3e5b374c3a38ba11b0a9c3c1 -->
 
 > A fictional eye-care marketing site, used as a sandbox for AI-assisted development workflows on an existing Next.js project.
 
