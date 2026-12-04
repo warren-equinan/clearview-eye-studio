@@ -39,15 +39,15 @@ there are no checkpoint commits. `/complete` creates the final commit.
 
 ## Build steps
 
-- [ ] 1. RED: add a test to `tests/baseline.test.mjs` that reads `src/app/page.tsx`
+- [x] 1. RED: add a test to `tests/baseline.test.mjs` that reads `src/app/page.tsx`
   and asserts it contains exactly one `<h1>` whose text is `A clearer vision for a
   brighter tomorrow.` and no longer contains `A clearer view of everyday life.`.
   Done when: `npm test` fails on that new test only.
-- [ ] 2. GREEN: change the `<h1>` text in `src/app/page.tsx` to
+- [x] 2. GREEN: change the `<h1>` text in `src/app/page.tsx` to
   `A clearer vision for a brighter tomorrow.` (keep the trailing period, change no
   other markup). Done when: `npm test` passes and `git diff` shows one changed
   string in `page.tsx`.
-- [ ] 3. VERIFY: run `npm run check`. Done when lint, typecheck, test and build
+- [x] 3. VERIFY: run `npm run check`. Done when lint, typecheck, test and build
   all pass.
 
 ## Files / areas
