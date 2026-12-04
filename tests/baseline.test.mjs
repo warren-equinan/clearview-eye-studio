@@ -1,4 +1,5 @@
 import test from "node:test";
+import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { services, getService } from "../src/features/services/data.ts";
 import { locations, filterLocations } from "../src/features/locations/data.ts";
@@ -11,3 +12,4 @@ test("location search handles empty and missing results", () => { assert.equal(f
 test("valid contact data passes", () => assert.deepEqual(validateContact({ name: "Demo User", email: "demo@example.test", message: "A sample message." }), {}));
 test("invalid contact data returns field errors", () => assert.deepEqual(Object.keys(validateContact({ name: " ", email: "invalid", message: "short" })), ["name", "email", "message"]));
 test("navigation includes all baseline pages", () => assert.deepEqual(navigation.map(x => x.href), ["/", "/services", "/locations", "/about", "/contact"]));
+test("home hero has a single h1 with the updated heading", () => { const page = readFileSync(new URL("../src/app/page.tsx", import.meta.url), "utf8"); assert.equal((page.match(/<h1[\s>]/g) ?? []).length, 1); assert.ok(page.includes("<h1>A clearer vision for a brighter tomorrow.</h1>")); assert.ok(!page.includes("A clearer view of everyday life.")); });
