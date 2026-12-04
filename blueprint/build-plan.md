@@ -28,3 +28,4 @@ Do not renumber completed features; their archived specs refer to those IDs.
 - [ ] 11. **Location search (DEMO-103)** - client-side search on `/locations` using `filterLocations`, clear action, no-results message
 - [ ] 12. **FAQ page (DEMO-104)** - `/faq` with at least five fictional Q&As, accessible expandable sections, nav link
 - [ ] 13. **Contact validation improvement (DEMO-105)** - message length limit, accessible character count, clear success state on edit, boundary tests
+- [ ] 14. **Change its subtext to Experience a better way to care for your vision, with expert guidance and personalized eyewear solutions.** - replace the home hero lede copy in `src/app/page.tsx`
